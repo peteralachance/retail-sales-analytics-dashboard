@@ -110,7 +110,7 @@ def load_regional_summary() -> pd.DataFrame:
             REGION,
             TOTAL_UNITS,
             TOTAL_SALES,
-            TRANSACTION_COUNT,
+            SALES_RECORD_COUNT,
             REVENUE_PER_UNIT
         FROM {DATABASE}.{SCHEMA}.REGIONAL_SUMMARY
         ORDER BY TOTAL_SALES DESC
@@ -126,7 +126,7 @@ def load_monthly_summary() -> pd.DataFrame:
             SALE_MONTH,
             TOTAL_UNITS,
             TOTAL_SALES,
-            TRANSACTION_COUNT,
+            SALES_RECORD_COUNT,
             FIRST_SALE_DATE,
             LAST_SALE_DATE,
             REVENUE_PER_UNIT
